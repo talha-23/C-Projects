@@ -1,0 +1,54 @@
+Car Make: suzki
+Car Model: mehran
+Car variant:vxr
+Manufacturing Year: 2018
+Car Price: 1300000
+--------------------------
+Car Make: honda
+Car Model: civic
+Car variant:rs turbo
+Manufacturing Year: 2019
+Car Price: 6500000
+--------------------------
+Car Make: suzuki
+Car Model: alto
+Car variant:vxl
+Manufacturing Year: 2017
+Car Price: 200000
+--------------------------
+Car Make: toyota
+Car Model: mark x
+Car variant:350g premium
+Manufacturing Year: 2005
+Car Price: 5000000
+--------------------------
+Car Make: toyota
+Car Model: camery
+Car variant:SE limited
+Manufacturing Year: 2020
+Car Price: 17000000
+--------------------------
+Car Make: tesla
+Car Model: model s
+Car variant:xl
+Manufacturing Year: 2024
+Car Price: 130000000
+-------------------------------------------------
+Car Make: toyota
+Car Model: crown
+Car variant:athlete
+Manufacturing Year: 2023
+Car Price: 40000000
+-------------------------------------------------
+Car Make: kia
+Car Model: sportage
+Car variant:awd
+Manufacturing Year: 2019
+Car Price: 6500000
+-------------------------------------------------
+Car Make: honda
+Car Model: honda
+Car variant:oriel
+Manufacturing Year: 2018
+Car Price: 3500000
+-------------------------------------------------

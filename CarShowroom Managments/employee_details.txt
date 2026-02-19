@@ -1,0 +1,20 @@
+Employee ID: 12
+Employee Name: ikram aslam
+Employee Role: guard
+Employee Salary: 20000
+Employee Contact: 123456789
+Date of Joining: 12-34-2426
+--------------------------
+Employee ID: 21
+Employee Name: hassan ali
+Employee Role: manager
+Employee Salary: 42300
+Employee Contact: 1234567
+Date of Joining: 23456
+--------------------------
+Employee ID: 13
+Employee Name: majid khan
+Employee Role: salesman
+Employee Salary: 35000
+Employee Contact: 1234567
+Date of Joining: 12-45-98

@@ -1,0 +1,14 @@
+CS101;Introduction to Programming;50;0
+CS102;Object Oriented Programming;45;0
+CS201;Data Structures;40;0
+CS202;Information Security;35;0
+CS203;Operating Systems;30;0
+CS301;Database Systems;40;0
+CS302;Computer Networks;35;0
+CS303;Software Engineering;30;0
+MATH101;Calculus I;60;0
+MATH102;Linear Algebra;55;0
+PHYS101;Physics I;50;0
+ENG101;English Composition;60;0
+ECON101;Principles of Economics;55;0
+STAT201;Probability and Statistics;45;0

@@ -1,0 +1,12 @@
+Action: ENTRY, Vehicle: dfghjk, Slot: 1, Time: Sun May 25 19:01:33 2025
+----------------------------------------
+Action: ENTRY, Vehicle: abs123, Slot: 1, Time: Mon May 26 09:57:49 2025
+----------------------------------------
+Action: EXIT, Vehicle: abs123, Slot: 1, Time: Mon May 26 10:01:02 2025
+Charges: Rs 300
+----------------------------------------
+Action: ENTRY, Vehicle: abc123, Slot: 1, Time: Thu Jun 12 10:41:33 2025
+----------------------------------------
+Action: EXIT, Vehicle: abc123, Slot: 1, Time: Thu Jun 12 10:47:13 2025
+Charges: Rs 5
+----------------------------------------
